@@ -272,10 +272,10 @@
       <div class="card">
         <h2>Start here</h2>
         <ul>
-          <li><strong>Record a meal:</strong> Records → <strong>+</strong> → Add meal, choose a food, enter grams or servings, then Save.</li>
+          <li><strong>Record a meal:</strong> tap <strong>+</strong> on Records, choose a food, enter grams or servings, then Save.</li>
           <li><strong>Add a food that is missing:</strong> Settings → Categories → <strong>+</strong>, or import a CSV/JSON file.</li>
           <li><strong>Set your target:</strong> Settings → Goals (BMR → expenditure → goal), then calibrate it over four weeks.</li>
-          <li><strong>Log your weight:</strong> Records → <strong>+</strong> → Log weight, or tap the weight card under the day summary.</li>
+          <li><strong>Log your weight:</strong> Records → <strong>⋯</strong> (top right) → Log weight, or tap the weight card under the day summary.</li>
           <li><strong>Back up:</strong> Settings → Backup (Lifetime Membership).</li>
         </ul>
         <ul class="req" aria-label="Requirements">
@@ -292,7 +292,7 @@
           <summary>How do I record something I ate?</summary>
           <div class="body">
             <p>
-              Open <strong>Records</strong> and tap <strong>+</strong> → <strong>Add meal</strong>.
+              Open <strong>Records</strong> and tap <strong>+</strong>.
               Choose a food, enter the amount in grams (or switch to servings if the food has one),
               pick the meal and time, and add an optional note, photo or voice note. Save puts it on
               the selected day and counts it against your target.
@@ -304,13 +304,14 @@
           <summary>How do I add a meal faster?</summary>
           <div class="body">
             <p>
-              <strong>Add meal</strong> opens with a grid of twelve foods: the ones you log most
+              <strong>Add meal</strong> opens with a grid of sixteen foods, four rows of four: the ones you log most
               and the ones you added yourself, topped up with a varied starter set from the
               reference library. Tap a tile and the form fills in. Tick more than one tile and the
               Save button becomes <strong>Add 3</strong>: each food is saved as its own entry with
               its usual portion, and the photo and note go to the first row.
               <strong>Choose a food</strong> below it still opens the whole library. On the diary,
-              each meal card shows its portion on the bottom corner of the picture.
+              each meal card is compact — name, calories and time — so more of the day fits on
+              screen.
             </p>
           </div>
         </details>
@@ -400,9 +401,16 @@
           <summary>How do I log my weight, and what is the four-week calibration?</summary>
           <div class="body">
             <p>
-              Open <strong>Records</strong>, tap <strong>+</strong> → <strong>Log weight</strong>
+              Open <strong>Records</strong>, tap <strong>⋯</strong> (top right) → <strong>Log weight</strong>
               and enter your morning weight. One value per day; logging the same day again replaces
               it. The card under the day summary shows the latest weight and the seven-day average.
+            </p>
+            <p>
+              The sheet also draws the weight history — the thin line is every weigh-in, the orange
+              line the seven-day average — and Stats shows the same chart even without a membership.
+              The Exercise form carries a <strong>Weight today</strong> field for the selected day: it
+              starts from your weight under Settings → About you, accepts a typed value, and a tap on
+              − / + moves 0.01 kg while holding it steps whole kilograms.
             </p>
             <p>
               <strong>Settings → Goals → 4-week calibration</strong> runs the protocol: weigh in
@@ -585,10 +593,10 @@
       <div class="card">
         <h2>Erste Schritte</h2>
         <ul>
-          <li><strong>Mahlzeit erfassen:</strong> Erfassung → <strong>+</strong> → Mahlzeit hinzufügen, Lebensmittel wählen, Gramm oder Portionen eintragen, sichern.</li>
+          <li><strong>Mahlzeit erfassen:</strong> in Erfassung auf <strong>+</strong> tippen, Lebensmittel wählen, Gramm oder Portionen eintragen, sichern.</li>
           <li><strong>Fehlendes Lebensmittel:</strong> Einstellungen → Kategorien → <strong>+</strong> oder eine CSV-/JSON-Datei importieren.</li>
           <li><strong>Ziel festlegen:</strong> Einstellungen → Ziele (Grundumsatz → Tagesumsatz → Ziel), dann über vier Wochen kalibrieren.</li>
-          <li><strong>Gewicht erfassen:</strong> Erfassung → <strong>+</strong> → Gewicht erfassen, oder auf die Gewichtskarte unter der Tagesübersicht tippen.</li>
+          <li><strong>Gewicht erfassen:</strong> Erfassung → <strong>⋯</strong> (oben rechts) → Gewicht erfassen, oder auf die Gewichtskarte unter der Tagesübersicht tippen.</li>
           <li><strong>Sicherung:</strong> Einstellungen → Sicherung (Lifetime-Mitgliedschaft).</li>
         </ul>
         <ul class="req" aria-label="Voraussetzungen">
@@ -605,8 +613,8 @@
           <summary>Wie erfasse ich, was ich gegessen habe?</summary>
           <div class="body">
             <p>
-              Öffne <strong>Erfassung</strong> und tippe auf <strong>+</strong> →
-              <strong>Mahlzeit hinzufügen</strong>. Wähle ein Lebensmittel, trage die Menge in Gramm
+              Öffne <strong>Erfassung</strong> und tippe auf <strong>+</strong>.
+              Wähle ein Lebensmittel, trage die Menge in Gramm
               ein (oder Portionen, falls hinterlegt), wähle Mahlzeit und Uhrzeit und ergänze bei
               Bedarf Notiz, Foto oder Sprachnotiz. Beim Sichern landet der Eintrag am gewählten Tag
               und zählt gegen dein Ziel.
@@ -618,15 +626,16 @@
           <summary>Wie erfasse ich eine Mahlzeit schneller?</summary>
           <div class="body">
             <p>
-              <strong>Mahlzeit hinzufügen</strong> öffnet mit einem Raster aus zwölf
-              Lebensmitteln: die, die du am meisten einträgst, und deine eigenen – aufgefüllt mit
+              <strong>Mahlzeit hinzufügen</strong> öffnet mit einem Raster aus sechzehn
+              Lebensmitteln, vier Reihen zu vier: die, die du am meisten einträgst, und deine eigenen – aufgefüllt mit
               einem abwechslungsreichen Startsatz aus der Referenzbibliothek. Tippe auf eine
               Kachel, und das Formular füllt sich. Tippe mehrere Kacheln an, und der Sichern-Knopf
               wird zu <strong>Hinzufügen (3)</strong>: jedes Lebensmittel wird ein eigener Eintrag
               mit seiner üblichen Portion, Foto und Notiz landen in der ersten Zeile.
               <strong>Lebensmittel wählen</strong> darunter
-              öffnet weiterhin die ganze Bibliothek. In der Tagesansicht zeigt jede
-              Mahlzeitenkarte ihre Portion unten auf dem Bild.
+              öffnet weiterhin die ganze Bibliothek. In der Tagesansicht ist jede
+              Mahlzeitenkarte kompakt – Name, Kalorien und Uhrzeit –, sodass mehr vom Tag auf den
+              Schirm passt.
             </p>
           </div>
         </details>
@@ -722,10 +731,18 @@
           <summary>Wie erfasse ich mein Gewicht, und wie funktioniert die 4-Wochen-Kalibrierung?</summary>
           <div class="body">
             <p>
-              Öffne <strong>Erfassung</strong>, tippe auf <strong>+</strong> →
+              Öffne <strong>Erfassung</strong>, tippe auf <strong>⋯</strong> (oben rechts) →
               <strong>Gewicht erfassen</strong> und trage dein Morgengewicht ein. Ein Wert pro Tag;
               erneutes Erfassen am selben Tag ersetzt ihn. Die Karte unter der Tagesübersicht zeigt
               das letzte Gewicht und den 7-Tage-Schnitt.
+            </p>
+            <p>
+              Das Blatt zeigt außerdem den Gewichtsverlauf – die dünne Linie ist jede Messung, die
+              orange Linie der Sieben-Tage-Durchschnitt – und die Statistik zeigt dieselbe Kurve
+              auch ohne Mitgliedschaft. Das Trainingsformular hat einen
+              <strong>Gewicht heute</strong>-Feld für den gewählten Tag: Es beginnt mit deinem Gewicht
+              unter Einstellungen → Über dich, nimmt einen eingetippten Wert an, und ein Tipp auf
+              − / + bewegt 0,01 kg, während Halten ganze Kilogramm schrittweise ändert.
             </p>
             <p>
               <strong>Einstellungen → Ziele → 4-Wochen-Kalibrierung</strong> führt durch das
@@ -915,10 +932,10 @@
       <div class="card">
         <h2>Pour commencer</h2>
         <ul>
-          <li><strong>Enregistrer un repas :</strong> Journal → <strong>+</strong> → Ajouter un repas, choisissez un aliment, saisissez les grammes ou les portions, puis Enregistrer.</li>
+          <li><strong>Enregistrer un repas :</strong> touchez <strong>+</strong> dans Journal, choisissez un aliment, saisissez les grammes ou les portions, puis Enregistrer.</li>
           <li><strong>Ajouter un aliment manquant :</strong> Réglages → Catégories → <strong>+</strong>, ou importez un fichier CSV/JSON.</li>
           <li><strong>Définir l'objectif :</strong> Réglages → Objectifs (métabolisme de base → dépense → objectif), puis calibrez-le sur quatre semaines.</li>
-          <li><strong>Relever le poids :</strong> Journal → <strong>+</strong> → Relever le poids, ou touchez la carte de poids sous le résumé du jour.</li>
+          <li><strong>Relever le poids :</strong> Journal → <strong>⋯</strong> (en haut à droite) → Relever le poids, ou touchez la carte de poids sous le résumé du jour.</li>
           <li><strong>Sauvegarder :</strong> Réglages → Sauvegarde (adhésion à vie).</li>
         </ul>
         <ul class="req" aria-label="Configuration requise">
@@ -935,8 +952,8 @@
           <summary>Comment enregistrer ce que j'ai mangé ?</summary>
           <div class="body">
             <p>
-              Ouvrez <strong>Journal</strong> et touchez <strong>+</strong> →
-              <strong>Ajouter un repas</strong>. Choisissez un aliment, saisissez la quantité en
+              Ouvrez <strong>Journal</strong> et touchez <strong>+</strong>.
+              Choisissez un aliment, saisissez la quantité en
               grammes (ou en portions si l'aliment en a une), choisissez le repas et l'heure, puis
               ajoutez si besoin une note, une photo ou une note vocale. Enregistrer place l'entrée au
               jour sélectionné et la compte dans votre objectif.
@@ -948,15 +965,15 @@
           <summary>Comment ajouter un repas plus vite ?</summary>
           <div class="body">
             <p>
-              <strong>Ajouter un repas</strong> s'ouvre sur une grille de douze aliments : ceux
-              que vous notez le plus et ceux que vous avez ajoutés, complétés par une sélection
+              <strong>Ajouter un repas</strong> s'ouvre sur une grille de seize aliments, quatre
+              rangées de quatre : ceux que vous notez le plus et ceux que vous avez ajoutés, complétés par une sélection
               variée de la bibliothèque de référence. Touchez une tuile et le formulaire se
               remplit. Touchez plusieurs tuiles et le bouton devient <strong>Ajouter (3)</strong> :
               chaque aliment est enregistré comme entrée distincte avec sa portion habituelle, et
               la photo et la note vont à la première ligne.
               <strong>Choisir un aliment</strong> en dessous ouvre toujours toute la
-              bibliothèque. Dans le journal, chaque carte de repas affiche sa portion en bas de la
-              photo.
+              bibliothèque. Dans le journal, chaque carte de repas est compacte — nom, calories et
+              heure — pour que davantage de la journée tienne à l'écran.
             </p>
           </div>
         </details>
@@ -1050,10 +1067,18 @@
           <summary>Comment relever mon poids, et comment fonctionne la calibration sur 4 semaines ?</summary>
           <div class="body">
             <p>
-              Ouvrez <strong>Journal</strong>, touchez <strong>+</strong> →
+              Ouvrez <strong>Journal</strong>, touchez <strong>⋯</strong> (en haut à droite) →
               <strong>Relever le poids</strong> et saisissez votre poids du matin. Une valeur par
               jour ; relever à nouveau le même jour la remplace. La carte sous le résumé du jour
               affiche le dernier poids et la moyenne sur sept jours.
+            </p>
+            <p>
+              La feuille trace aussi l'historique du poids — la ligne fine montre chaque pesée, la
+              ligne orange la moyenne sur sept jours — et Statistiques affiche le même graphique
+              même sans adhésion. Le formulaire d'exercice propose un stepper
+              <strong>Poids du jour</strong> pour le jour sélectionné : il démarre sur votre poids
+              dans Réglages → À propos de vous, accepte une valeur saisie, et un tap sur − / + bouge
+              de 0,01 kg tandis qu'un appui long avance en kilogrammes entiers.
             </p>
             <p>
               <strong>Réglages → Objectifs → Calibration sur 4 semaines</strong> suit le protocole :
@@ -1244,10 +1269,10 @@
       <div class="card">
         <h2>Para empezar</h2>
         <ul>
-          <li><strong>Registrar una comida:</strong> Registro → <strong>+</strong> → Añadir comida, elige un alimento, indica gramos o porciones y guarda.</li>
+          <li><strong>Registrar una comida:</strong> toca <strong>+</strong> en Registro, elige un alimento, indica gramos o porciones y guarda.</li>
           <li><strong>Añadir un alimento que falta:</strong> Ajustes → Categorías → <strong>+</strong>, o importa un archivo CSV/JSON.</li>
           <li><strong>Definir tu objetivo:</strong> Ajustes → Objetivos (metabolismo basal → gasto → objetivo), y calíbralo durante cuatro semanas.</li>
-          <li><strong>Registrar tu peso:</strong> Registro → <strong>+</strong> → Registrar peso, o toca la tarjeta de peso bajo el resumen del día.</li>
+          <li><strong>Registrar tu peso:</strong> Registro → <strong>⋯</strong> (arriba a la derecha) → Registrar peso, o toca la tarjeta de peso bajo el resumen del día.</li>
           <li><strong>Copia de seguridad:</strong> Ajustes → Copia de seguridad (membresía de por vida).</li>
         </ul>
         <ul class="req" aria-label="Requisitos">
@@ -1264,8 +1289,8 @@
           <summary>¿Cómo registro algo que he comido?</summary>
           <div class="body">
             <p>
-              Abre <strong>Registro</strong> y toca <strong>+</strong> →
-              <strong>Añadir comida</strong>. Elige un alimento, indica la cantidad en gramos (o
+              Abre <strong>Registro</strong> y toca <strong>+</strong>.
+              Elige un alimento, indica la cantidad en gramos (o
               cambia a porciones si el alimento tiene una), selecciona la comida y la hora, y añade
               si quieres una nota, una foto o una nota de voz. Al guardar, la entrada aparece en el
               día seleccionado y cuenta para tu objetivo.
@@ -1277,14 +1302,14 @@
           <summary>¿Cómo añado una comida más rápido?</summary>
           <div class="body">
             <p>
-              <strong>Añadir comida</strong> se abre con una cuadrícula de doce alimentos: los que
+              <strong>Añadir comida</strong> se abre con una cuadrícula de dieciséis alimentos, cuatro filas de cuatro: los que
               más registras y los que has creado tú, completados con una selección variada de la
               biblioteca de referencia. Toca un recuadro y el formulario se rellena. Marca varios
               recuadros y el botón pasa a <strong>Añadir (3)</strong>: cada alimento se guarda como
               una entrada con su porción habitual, y la foto y la nota van a la primera fila.
               <strong>Elegir alimento</strong> debajo sigue abriendo toda la biblioteca. En el
-              diario, cada tarjeta de comida muestra su porción sobre la foto, en la esquina
-              inferior.
+              diario, cada tarjeta de comida es compacta —nombre, calorías y hora—, así caben más
+              comidas en pantalla.
             </p>
           </div>
         </details>
@@ -1375,10 +1400,18 @@
           <summary>¿Cómo registro mi peso y cómo funciona la calibración de 4 semanas?</summary>
           <div class="body">
             <p>
-              Abre <strong>Registro</strong>, toca <strong>+</strong> →
+              Abre <strong>Registro</strong>, toca <strong>⋯</strong> (arriba a la derecha) →
               <strong>Registrar peso</strong> e introduce tu peso de la mañana. Un valor al día;
               registrarlo otra vez el mismo día lo sustituye. La tarjeta bajo el resumen del día
               muestra el último peso y la media de siete días.
+            </p>
+            <p>
+              La hoja dibuja también el historial de peso — la línea fina es cada pesaje, la naranja
+              la media de siete días — y Estadísticas muestra el mismo gráfico incluso sin
+              membresía. El formulario de ejercicio tiene un campo <strong>Peso de hoy</strong> para
+              el día seleccionado: empieza con tu peso en Ajustes → Sobre ti, acepta un valor
+              escrito, y un toque en − / + mueve 0,01 kg mientras que mantenerlo pulsado avanza en
+              kilogramos enteros.
             </p>
             <p>
               <strong>Ajustes → Objetivos → Calibración de 4 semanas</strong> sigue el protocolo:
